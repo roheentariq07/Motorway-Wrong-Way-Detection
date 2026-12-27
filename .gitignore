@@ -1,0 +1,19 @@
+
+# Python temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Original input videos
+input_videos/
+
+# Large processed videos
+outputs/processed_videos/
+
+# Private report containing student details
+Report/
+
+# Environment and editor files
+.env
+.vscode/
+outputs/processed_video/
